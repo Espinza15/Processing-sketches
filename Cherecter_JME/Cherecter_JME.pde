@@ -17,3 +17,4 @@ line( 165, 200, 193, 200); //horrizontal line for H
 line( 220, 175, 230, 260); //main line of I
 line( 200, 165, 240, 185); //top line of I 
 line( 215, 255, 245, 265);  //bottom line of I
+save("game_character.png");

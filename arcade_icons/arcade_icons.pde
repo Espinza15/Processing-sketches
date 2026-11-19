@@ -27,8 +27,33 @@ triangle( 275, 135, 266, 150, 287, 150);
 triangle( 300, 135, 288, 150, 312, 150);
 triangle( 325, 135, 313, 150, 337, 150);
 
-
 // Power-up (bottom-left quarter)
+
+fill( 255, 255, 0);
+ellipse( 100, 300, 100, 100);
+stroke(10);
+ellipse( 100, 300, 80, 80);
+noStroke();
+fill( 234, 202, 40);
+rect( 75, 275, 50, 50);
+fill(255); //white
+rect( 110, 275, 20, 20);
+rect( 70, 275, 20, 20);
+fill(0, 255, 0); //green trangles
+triangle( 90, 275, 90, 295, 100, 275);
+triangle( 90, 295, 110, 275, 400, 300); 
+
+triangle( 100, 310, 90, 325, 110, 325); //bottom
+
+
+//triangle( 100, 280, 90, 300, 110, 300);
+//triangle( 90, 320, 100, 320, 100, 315); 
+
+
+
+
+
+
 
 
 

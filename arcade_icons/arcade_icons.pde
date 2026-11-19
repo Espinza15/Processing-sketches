@@ -22,7 +22,10 @@ ellipse( 318, 85, 26, 32);
 fill( 27, 70, 222);
 ellipse( 288, 90, 12, 14);
 ellipse( 324, 90, 12, 14);
-
+fill(0);
+triangle( 275, 135, 266, 150, 287, 150);
+triangle( 300, 135, 288, 150, 312, 150);
+triangle( 325, 135, 313, 150, 337, 150);
 
 
 // Power-up (bottom-left quarter)

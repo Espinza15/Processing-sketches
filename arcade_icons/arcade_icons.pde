@@ -33,12 +33,18 @@ fill( 255, 255, 0);
 ellipse( 100, 300, 100, 100);
 stroke(10);
 ellipse( 100, 300, 80, 80);
-//noStroke();
 rect( 90, 270, 20, 60);
 
 
 
-
-
-
 // My icon (bottom-right quarter)
+noStroke();
+fill( 227, 172, 112);
+rect( 280, 280, 60, 40, 20);     //head
+fill( 237, 0, 0);
+rect( 280, 275, 60, 25, 15);     //top of hat
+fill( 30, 237, 0);
+ellipse( 300, 305, 5, 10);       //left eye
+ellipse( 310, 305, 5, 10);       //right eye
+fill( 237, 0, 0);
+rect( 265, 290, 50, 10, 5);      //thing that comes out of hap to cover the sun

@@ -48,3 +48,5 @@ ellipse( 300, 305, 5, 10);       //left eye
 ellipse( 310, 305, 5, 10);       //right eye
 fill( 237, 0, 0);
 rect( 265, 290, 50, 10, 5);      //thing that comes out of hap to cover the sun
+fill( 0, 25, 237);
+rect( 280, 320, 60, 60, 10);         //body

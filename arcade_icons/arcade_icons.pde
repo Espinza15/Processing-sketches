@@ -1,6 +1,6 @@
 // arcade_icons.ede
 // Four arcade icons, drawn with shapes
-// By: your name
+// By: Yoshi
 
 size(400, 400);
 background(0);   // black, like an arcade screen
